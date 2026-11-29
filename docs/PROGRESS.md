@@ -47,6 +47,8 @@
 - Learning Mode as default AI collaboration mode
 - Discovery deliverables should distinguish confirmed alignment, provisional targets, scope boundaries, and outstanding questions before architecture design begins
 - V1 product scope boundaries should be documented separately from items out of scope for a discovery document
+- Follow-on technical discovery should proceed in this order: pilot scope, integration/security constraints, then evaluation/release criteria
+- Atlas recommendations should emphasize evidence-backed, safe next steps for human review rather than direct destructive action
 - GitHub remote established at `github.com/schradermade/atlas`
 - Repository baseline captured in initial commit `a7f87d6`
 
@@ -63,6 +65,7 @@
 - Resolve pilot scope for ATL-001, including selected incident categories, low-complexity definition, and pilot users
 - Confirm integration and security constraints, including accessible systems, auth/network controls, and API limitations
 - Define evaluation and release criteria, including sample size, review method, and thresholds for progressing beyond discovery
+- Draft the follow-on technical discovery question set reflecting the agreed sequencing and safe-recommendation framing
 
 ## Known Technical Concerns
 
@@ -76,4 +79,4 @@ None currently identified.
 
 ## Next Assignment
 
-ATL-001: Prepare follow-on technical discovery questions and complete customer discovery
+ATL-001: Draft the follow-on technical discovery question set and complete customer discovery
