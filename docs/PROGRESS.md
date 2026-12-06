@@ -32,6 +32,8 @@
 - [x] Complete ATL-003 — Repository and Environment
 - [x] Start ATL-001 — Customer Discovery
 - [x] Draft `docs/architecture/001-customer-discovery.md`
+- [x] Draft `docs/learning/week-01-technical-discovery-study-guide.md`
+- [x] Draft the follow-on technical discovery question set for ATL-001
 
 ## Technical Decisions
 
@@ -49,6 +51,9 @@
 - V1 product scope boundaries should be documented separately from items out of scope for a discovery document
 - Follow-on technical discovery should proceed in this order: pilot scope, integration/security constraints, then evaluation/release criteria
 - Atlas recommendations should emphasize evidence-backed, safe next steps for human review rather than direct destructive action
+- Follow-on technical discovery questions should separate workflow, data reviewed, access surface, and access constraints rather than collapsing them into one prompt
+- Evaluation planning should define output shape before judgment dimensions, thresholds, and sign-off authority
+- Safety should be treated as a hard gate for recommendations, not merely a scored evaluation dimension
 - GitHub remote established at `github.com/schradermade/atlas`
 - Repository baseline captured in initial commit `a7f87d6`
 
@@ -65,7 +70,8 @@
 - Resolve pilot scope for ATL-001, including selected incident categories, low-complexity definition, and pilot users
 - Confirm integration and security constraints, including accessible systems, auth/network controls, and API limitations
 - Define evaluation and release criteria, including sample size, review method, and thresholds for progressing beyond discovery
-- Draft the follow-on technical discovery question set reflecting the agreed sequencing and safe-recommendation framing
+- Run the follow-on technical discovery session using the finalized question set
+- Continue building reusable learning reference material from study sessions where it improves future recall
 
 ## Known Technical Concerns
 
@@ -79,4 +85,4 @@ None currently identified.
 
 ## Next Assignment
 
-ATL-001: Draft the follow-on technical discovery question set and complete customer discovery
+ATL-001: Run the follow-on technical discovery session and complete customer discovery

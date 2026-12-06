@@ -41,6 +41,28 @@ These targets are provisional and need validation against pilot scope, measureme
 - Reduce junior-engineer MTTR toward about 95 minutes
 - Improve consistency and quality of evidence-backed incident diagnosis
 
+## Follow-On Technical Discovery Questions
+
+### Pilot Scope
+
+- Which 2-3 incident categories do you want V1 to support?
+- For each of those categories, what conditions would make an incident low enough complexity to include in the pilot, and what conditions would put it out of scope?
+- Given that scope, which engineers work closest to these incidents and should participate in the pilot and output review process?
+
+### Integration and Security Constraints
+
+- Can you walk me through how an engineer investigates one of these incidents today, step by step, including what they look at and how they reason through it?
+- At each step, what specific signals, records, or context is the engineer reviewing, and which system holds each of them?
+- For each of those data points, is there an API or integration surface Atlas could use to access it?
+- What auth, network, rate-limit, permission, or policy constraints could block or limit Atlas's access to that data?
+
+### Evaluation and Release Criteria
+
+- What should Atlas produce for an incident to be useful to a junior engineer—for example, a recommendation or no recommendation, supporting citations, safe next steps, and a confidence signal?
+- When reviewing an Atlas output, what dimensions determine whether it is acceptable to send to a junior engineer—for example, correctness, safety, evidentiary support, usefulness, and clarity?
+- What thresholds must those dimensions meet for the output to be acceptable—for example, what must always pass, what must be cited, and what level of review confidence is required?
+- Who will decide whether Atlas has met the bar to move beyond the pilot, and what evidence will they require to sign off?
+
 ## Outstanding Questions
 
 - Pilot scope: finalize supported incident categories, low-complexity definition, and pilot users
@@ -49,5 +71,5 @@ These targets are provisional and need validation against pilot scope, measureme
 
 ## Next Steps
 
-- Follow-on technical discovery to resolve pilot scope, integration/security constraints, and evaluation/release criteria
-- Use the follow-on discovery output to finalize the initial architecture and implementation plan.
+- Run follow-on technical discovery using the finalized question set above
+- Use the follow-on discovery output to finalize the initial architecture and implementation plan

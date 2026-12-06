@@ -22,10 +22,11 @@ Acceptance criteria:
 Progress notes:
 
 - Initial customer discovery one-pager drafted at `docs/architecture/001-customer-discovery.md`.
-- Follow-on technical discovery is still required before ATL-001 can be closed.
-- Remaining work: finalize pilot scope, integration/security constraints, and evaluation/release criteria.
+- Follow-on technical discovery question set is now drafted and ordered.
+- Remaining work: run the follow-on discovery and confirm pilot scope, integration/security constraints, and evaluation/release criteria.
 - Discovery sequencing for the follow-on session is now clarified: pilot scope first, integration/security constraints second, evaluation/release criteria last.
 - Recommendation guidance is now clearer: Atlas should provide evidence-backed recommendations and safe next steps for human review rather than direct destructive actions.
+- Evaluation framing is now clearer: define output shape first, then evaluation dimensions, then thresholds, then sign-off authority.
 
 ### ATL-002 — Initial System Design
 
